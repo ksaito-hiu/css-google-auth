@@ -1,6 +1,6 @@
 {
   "name": "css-google-auth",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "description": "Components for Google authentication in CommunitySolidServer.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -44,11 +44,11 @@
   },
   "homepage": "https://github.com/ksaito-hiu/css-google-auth#readme",
   "dependencies": {
-    "@solid/community-server": "^7.1.2",
-    "openid-client": "^5.6.5"
+    "@solid/community-server": "^7.3.1",
+    "openid-client": "^5.7.1"
   },
   "devDependencies": {
-    "@tsconfig/node18": "^18.2.3",
+    "@tsconfig/node18": "^18.2.8",
     "componentsjs-generator": "^3.1.2",
     "typescript": "5.1.6"
   }
